@@ -21,7 +21,6 @@
 *.sublime-workspace
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -51,3 +50,4 @@ src/assets/components/themes/viva-light/
 src/assets/components/themes/viva-dark/
 src/assets/components/themes/mira/
 src/assets/components/themes/nano/
+config.bat
