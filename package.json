@@ -1,16 +1,16 @@
 {
   "name": "primeng",
-  "version": "12.2.3-SNAPSHOT",
+  "version": "12.2.3",
   "license": "MIT",
   "scripts": {
     "ng": "ng",
     "postinstall": "ngcc --properties es2015 browser module main --first-only --create-ivy-entry-points",
-    "start": "ng serve",
-    "build": "ng build",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e",
-    "build-lib": "ng build primeng-library && gulp build-assets"
+    "build-lib": "node init && ng build primeng-library && gulp build-assets"
   },
   "repository": {
     "type": "git",
